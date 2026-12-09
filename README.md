@@ -1,6 +1,6 @@
 # EX. No. 2.2 – CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
 
-
+## DATE:01/10/2026
 ## AIM
 
 To create a 3D solid model from the given isometric drawing using Autodesk Fusion 360.
